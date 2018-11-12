@@ -18,3 +18,11 @@
 
 #### Get value or default if not found
     String value = noteMap.getOrDefault("key-string", "ex");
+
+## String
+
+#### Declare
+    String str = "ex";
+
+#### Get a character at an index
+    str.charAt(0);
