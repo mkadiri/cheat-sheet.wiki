@@ -19,6 +19,18 @@
     // Get value or default if not found
     String value = noteMap.getOrDefault("key-string", "ex");
 
+## HashSet
+
+Cannot add duplicates (they will be ignored)
+
+
+    // Declare
+    Set<String> ex = new HashSet<>();
+  
+    // Add
+    ex.add("monday");
+    ex.add("tuesday");
+
 ## String
 
     // Declare
