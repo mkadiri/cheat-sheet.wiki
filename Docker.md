@@ -3,3 +3,6 @@
 
     # restore database
     cat ~/[BACKUP_FILE].sql | docker exec -i mysql /usr/bin/mysql -u root --password=root [DATABASE]
+    
+    # run doctrine migrations
+    docker exec -i [CONTAINER] /var/www/site/vendor/bin/doctrine-module m:m
