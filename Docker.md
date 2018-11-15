@@ -6,3 +6,6 @@
     
     # run doctrine migrations
     docker exec -i [CONTAINER] /var/www/site/vendor/bin/doctrine-module m:m
+
+    # execute a bash command on a container in one line
+    docker exec -ti [CONTAINER] bash -c "echo 'xdebug.remote_host = 172.17.0.1' >> /etc/php/7.1/mods-available/xdebug.ini && service apache2 reload"
