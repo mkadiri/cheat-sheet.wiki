@@ -17,5 +17,7 @@ php bin/console make:migration
 # run migrations
 php bin/console doctrine:migrations:migrate
 
+# regenerates getters and setters
+php bin/console make:entity --regenerate
 
 ```
