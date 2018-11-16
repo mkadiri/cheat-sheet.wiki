@@ -8,14 +8,11 @@ php bin/console make:entity
 # create controller
 php bin/console make:controller
 
-# run doctrine migrations
-php bin/console doctrine:migrations:migrate --no-interaction
-
 # create migrations from entities
 php bin/console make:migration
 
 # run migrations
-php bin/console doctrine:migrations:migrate
+php bin/console doctrine:migrations:migrate --no-interaction
 
 # regenerates getters and setters
 php bin/console make:entity --regenerate
