@@ -17,4 +17,7 @@ php bin/console doctrine:migrations:migrate --no-interaction
 # regenerates getters and setters
 php bin/console make:entity --regenerate
 
+# autowire after creating service class
+php bin/console debug:autowiring
+
 ```
