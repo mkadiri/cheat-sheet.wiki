@@ -3,3 +3,5 @@ SOLID
 CLEAN CODE
 
 DESIGN PATTERNS
+
+busines logic
