@@ -1,0 +1,21 @@
+```
+# create database if it doesn't exist
+php bin/console doctrine:database:create --env=prod --if-not-exists
+
+# create/edit entity
+php bin/console make:entity
+
+# create controller
+php bin/console make:controller
+
+# run doctrine migrations
+php bin/console doctrine:migrations:migrate --no-interaction
+
+# create migrations from entities
+php bin/console make:migration
+
+# run migrations
+php bin/console doctrine:migrations:migrate
+
+
+```
