@@ -5,6 +5,29 @@ php bin/console doctrine:database:create --env=prod --if-not-exists
 # create/edit entity
 php bin/console make:entity
 
+# create doctrine relationship property
+php bin/console make:entity
+select field type -> relation
+
+choose relationship type
+What type of relationship is this?
+ ------------ --------------------------------------------------------------------- 
+  Type         Description                                                          
+ ------------ --------------------------------------------------------------------- 
+  ManyToOne    Each AdEntity relates to (has) one UserEntity.                       
+               Each UserEntity can relate/has to (have) many AdEntity objects       
+                                                                                    
+  OneToMany    Each AdEntity relates can relate to (have) many UserEntity objects.  
+               Each UserEntity relates to (has) one AdEntity                        
+                                                                                    
+  ManyToMany   Each AdEntity relates can relate to (have) many UserEntity objects.  
+               Each UserEntity can also relate to (have) many AdEntity objects      
+                                                                                    
+  OneToOne     Each AdEntity relates to (has) exactly one UserEntity.               
+               Each UserEntity also relates to (has) exactly one AdEntity.          
+ ------------ --------------------------------------------------------------------- 
+
+
 # create controller
 php bin/console make:controller
 
