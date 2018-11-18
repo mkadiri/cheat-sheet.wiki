@@ -20,4 +20,14 @@ php bin/console make:entity --regenerate
 # autowire after creating service class
 php bin/console debug:autowiring
 
+# services.yaml, this is where you declare services
+parameters:
+
+services:
+    app.jwt_token_authenticator:
+        class: App\Security\Guard\JWTTokenAuthenticator
+        parent: lexik_jwt_authentication.security.guard.jwt_token_authenticator
+
+
+
 ```
