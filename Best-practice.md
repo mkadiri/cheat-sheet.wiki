@@ -13,15 +13,22 @@ S - `Single responsibility principle`
 O - `Open-closed principle` 
 - code is open for extension but closed for modification
 - design class that you should be able to extend without modifying
-- behaviour can be extended, behavior in new different way
+- behavior can be extended, behavior in new different way
 - achieved through abstraction 
 - use interfaces, pass interfaces to a class instead of the class which implements the interface
 - using interfaces allows you to extend code and stops you from changing code that is set in stone 
 
-- L - `Liskov substitution principle` - A derived class should be substitutable for it's base class
-- I - `Interface segregation principle` - Interfaces should be kept small, classes shouldn't implement functions they don't need
-- D - `Dependency inversion principle`
+L - `Liskov substitution principle` 
+- A derived class should be substitutable for it's base class
+- TODO
 
+I - `Interface segregation principle` 
+- Interfaces should be kept small
+- classes shouldn't implement functions they don't need
+- TODO
+
+D - `Dependency inversion principle`
+- TODO
 
 CLEAN CODE
 
