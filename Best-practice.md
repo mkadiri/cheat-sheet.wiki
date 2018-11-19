@@ -1,7 +1,33 @@
-SOLID
+## SOLID
+
+- SOLID is a methodology for creating maintainable testable code.
+- It's an acronym coined by the author Robert Martin (uncle Bob)
+
+### SOLID stands for
+S - `Single responsibility principle` 
+- A class should only have one job
+- makes code easier to implement
+- class should implement strongly related logic
+- Makes code more re-usable
+
+O - `Open-closed principle` 
+- code is open for extension but closed for modification
+- design class that you should be able to extend without modifying
+- behaviour can be extended, behavior in new different way
+- achieved through abstraction 
+- use interfaces, pass interfaces to a class instead of the class which implements the interface
+- using interfaces allows you to extend code and stops you from changing code that is set in stone 
+
+- L - `Liskov substitution principle` - A derived class should be substitutable for it's base class
+- I - `Interface segregation principle` - Interfaces should be kept small, classes shouldn't implement functions they don't need
+- D - `Dependency inversion principle`
+
 
 CLEAN CODE
 
 DESIGN PATTERNS
 
 busines logic
+
+OOP what is it
+4 pillars of OOP
