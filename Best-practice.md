@@ -1,3 +1,13 @@
+## Inversion of control (IoC) [1]
+- Is about separating concerns and giving classes more freedom
+- Basically decoupling, making sure that classes don't have very close relationships
+- encourages independency among classes
+- benefits: makes getting rid of classes you don't need easier. makes testing easier
+
+## Dependency Injection
+- Passing and object to which a class depends on
+- means you don't depend on a particular implementation, dependencies can be swapped out
+
 ## SOLID
 
 - SOLID is a methodology for creating maintainable testable code.
@@ -38,3 +48,8 @@ busines logic
 
 OOP what is it
 4 pillars of OOP
+
+
+## References
+
+[1] https://stackoverflow.com/questions/3058/what-is-inversion-of-control#15209603
