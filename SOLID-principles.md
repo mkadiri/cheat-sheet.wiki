@@ -1,0 +1,36 @@
+- SOLID is a methodology for creating maintainable testable code.
+- It's an acronym coined by the author Robert Martin (uncle Bob)
+
+S - `Single responsibility principle` 
+- A class should only have one job
+- makes code easier to implement
+- class should implement strongly related logic
+- Makes code more re-usable
+
+O - `Open-closed principle` 
+- code is open for extension but closed for modification
+- design class that you should be able to extend without modifying
+- behavior can be extended, behavior in new different way
+- achieved through abstraction 
+- use interfaces, pass interfaces to a class instead of the class which implements the interface
+- using interfaces allows you to extend code and stops you from changing code that is set in stone 
+
+L - `Liskov substitution principle` 
+- A derived class should be substitutable for it's base class
+- e.g. If Dog is a subtype of Animal, Dog may be replaced with Animal without resulting in unexpected behavior 
+- square example:
+   - in mathematics a square is a type of rectangle, but in programming it's not
+   - you can set the width and height of a rectangle but a square needs to have equal sides
+   - squares can not then be extended from a rectangle
+   - solution, make sure square does not inherit from 
+
+I - `Interface segregation principle` 
+- Interfaces should be kept small
+- classes shouldn't implement interfaces they don't need
+- defining functions that you don't need is interface pollution
+- fat interfaces should be broken down in to role interfaces
+- role interfaces are behavior specific interfaces
+
+D - `Dependency inversion principle`
+- Depend on abstractions rather than concretions 
+- Inject interfaces instead of classes
