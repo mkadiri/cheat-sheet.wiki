@@ -60,7 +60,25 @@ D - `Dependency inversion principle`
 busines logic
 
 OOP what is it
-4 pillars of OOP
+
+
+### 4 pillars of OOP (A PIE)
+
+`Abstraction` 
+- exposing essential features while hiding irrelevant data
+- reduces code complexity
+- more aesthetically pleasing
+
+`Polymorphism`
+- poly - many, morphism = change
+- something that comes in many forms
+- essentially a class that can come in different forms e.g. Animal can be Dog or Cat `Animal an = new Cat();`
+- allows you to implement the same function in different classes that return different results, essentially overriding behavior
+
+`Inheritance`
+- The ability for a class to pass down code to it's extended classes
+
+`Encapsulation`
 
 
 ### References
