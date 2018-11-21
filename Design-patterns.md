@@ -5,6 +5,13 @@
 - can be achieved by disabling a constructor and creating a static function
 - instantiated once
 
+`Factory`
+- creates an object and deals with injecting dependencies 
+- does not expose the instantiation logic
+
+`Factor method`
+`Abstract Factory`
+
 ---
 
 ### Structural
