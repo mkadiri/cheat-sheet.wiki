@@ -4,16 +4,19 @@
 - encourages independency among classes
 - benefits: makes getting rid of classes you don't need easier. makes testing easier
 
+---
+
 ### Dependency Injection
 - Passing and object to which a class depends on
 - means you don't depend on a particular implementation, dependencies can be swapped out
+
+---
 
 ### SOLID [2]
 
 - SOLID is a methodology for creating maintainable testable code.
 - It's an acronym coined by the author Robert Martin (uncle Bob)
 
-#### SOLID stands for
 S - `Single responsibility principle` 
 - A class should only have one job
 - makes code easier to implement
@@ -30,19 +33,29 @@ O - `Open-closed principle`
 
 L - `Liskov substitution principle` 
 - A derived class should be substitutable for it's base class
-- TODO
+- e.g. If Dog is a subtype of Animal, Dog may be replaced with Animal without resulting in unexpected behavior 
+- square example:
+   - in mathematics a square is a type of rectangle, but in programming it's not
+   - you can set the width and height of a rectangle but a square needs to have equal sides
+   - squares can not then be extended from a rectangle
+   - solution, make sure square does not inherit from 
 
 I - `Interface segregation principle` 
 - Interfaces should be kept small
-- classes shouldn't implement functions they don't need
-- TODO
+- classes shouldn't implement interfaces they don't need
+- defining functions that you don't need is interface pollution
+- fat interfaces should be broken down in to role interfaces
+- role interfaces are behavior specific interfaces
 
 D - `Dependency inversion principle`
-- TODO
+- Depend on abstractions rather than concretions 
+- Inject interfaces instead of classes
 
-CLEAN CODE
+---
 
-DESIGN PATTERNS
+### Clean code
+
+### Design patterns
 
 busines logic
 
