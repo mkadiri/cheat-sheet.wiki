@@ -1,6 +1,8 @@
 - SOLID is a methodology for creating maintainable testable code.
 - It's an acronym coined by the author Robert Martin (uncle Bob)
 
+---
+
 S - `Single responsibility principle` 
 - A class should only have one job
 - makes code easier to implement
