@@ -66,4 +66,5 @@ OOP what is it
 ### References
 
 [1] https://stackoverflow.com/questions/3058/what-is-inversion-of-control#15209603
+
 [2] https://hackernoon.com/solid-principles-made-easy-67b1246bcdf
