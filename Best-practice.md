@@ -79,7 +79,8 @@ OOP what is it
 - The ability for a class to pass down code to it's extended classes
 
 `Encapsulation`
-
+- Putting things together, putting them in to a package
+- keeping related properties into a function
 
 ### References
 
