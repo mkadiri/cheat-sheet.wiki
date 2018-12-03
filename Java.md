@@ -38,3 +38,8 @@ Cannot add duplicates (they will be ignored)
 
     // Get a character at an index
     str.charAt(0);
+
+## ArrayList
+```
+List<MyType> myList = new ArrayList<>();
+```
