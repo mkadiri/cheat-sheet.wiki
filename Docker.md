@@ -9,3 +9,18 @@
 
     # execute a bash command on a container in one line
     docker exec -ti [CONTAINER] bash -c "echo 'xdebug.remote_host = 172.17.0.1' >> /etc/php/7.1/mods-available/xdebug.ini && service apache2 reload"
+
+clean up docker
+```
+# remove dangling images
+docker image prune
+
+# remove volume data
+docker volume prune
+
+# remove all networks
+docker network prune
+
+# prune all
+docker system prune
+```
