@@ -2,4 +2,16 @@
 # make read-only folder editable
 sudo chmod -R 777 [folder_name]
 
+# create symbolic link
+# creates link to bin (application) folder
+ln -s ~/.git/kubenv /usr/local/bin/kubenv
+
+# display hidden files
+ls -a
+
+# display details of files
+ls -l
+
+
+
 ```
