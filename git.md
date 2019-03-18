@@ -7,4 +7,8 @@ git remote set-url origin [URL]
 # switch accounts
 git config user.name 'mkadiri'
 git config user.email 'my@email.com'
+
+# delete tags
+git push --delete origin v1.11.1 && git tag --delete v1.11.1  
+
 ```
