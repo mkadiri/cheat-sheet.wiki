@@ -12,6 +12,7 @@ ls -a
 # display details of files
 ls -l
 
-
+# grab container name and save it to env var
+MKADIRI_MASTER_CONTAINER=$(kubenv pods mkadiri.aws1-test | grep quidco-web-app | awk '{print $1}')
 
 ```
