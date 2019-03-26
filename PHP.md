@@ -17,3 +17,13 @@ public function getName(): ?string {
 # install dependency for dev
 composer require --dev phpunit/phpunit
 ```
+
+```
+# get php.ini location used by currently installed php
+php -i | grep php.ini
+
+# check memory_limit in php and replace value
+php -i | grep memory_limit
+cat /etc/php7/php.ini | grep memory_limit
+sed -i 's/memory_limit.*/memory_limit = 512M/' /etc/php7/php.ini
+```
