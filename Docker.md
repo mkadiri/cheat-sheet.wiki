@@ -10,6 +10,11 @@
     # execute a bash command on a container in one line
     docker exec -ti [CONTAINER] bash -c "echo 'xdebug.remote_host = 172.17.0.1' >> /etc/php/7.1/mods-available/xdebug.ini && service apache2 reload"
 
+```
+# run mysql on docker container
+docker exec -i mysql mysql <<< "CREATE DATABASE wallet_test; show databases;"
+```
+
 ### clean up docker
 ```
 # remove dangling images
