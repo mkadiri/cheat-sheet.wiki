@@ -15,4 +15,10 @@ ls -l
 # grab container name and save it to env var
 MKADIRI_MASTER_CONTAINER=$(kubenv pods mkadiri.aws1-test | grep quidco-web-app | awk '{print $1}')
 
+# Run bash script in background 
+nohup bash run-all.sh &
+
+# view bash script background logs
+tail -f nohup.out
+
 ```
