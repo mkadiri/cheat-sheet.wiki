@@ -21,4 +21,7 @@ nohup bash run-all.sh &
 # view bash script background logs
 tail -f nohup.out
 
+# find files
+find . -name *.php
+
 ```
