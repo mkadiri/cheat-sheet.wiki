@@ -22,4 +22,8 @@ kubenv status mkadiri.aws1-test
 # grab container name and assign it to env var
 MKADIRI_MASTER_CONTAINER=$(kubenv pods mkadiri.aws1-test | grep web-app | awk '{print $1}')
 
+# update kubenv
+kubenv pull
+bash ~/Git/kubenv/install.sh remote-only
+
 ```
