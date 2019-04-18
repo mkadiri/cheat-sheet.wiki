@@ -19,6 +19,9 @@ kubenv deploy-app mkadiri.aws1-test quidco-web-app master
 # display services
 kubenv status mkadiri.aws1-test
 
+# update all images
+kubenv update
+
 # grab container name and assign it to env var
 MKADIRI_MASTER_CONTAINER=$(kubenv pods mkadiri.aws1-test | grep web-app | awk '{print $1}')
 
