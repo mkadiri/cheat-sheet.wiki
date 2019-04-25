@@ -22,4 +22,11 @@ kubectl describe pod/quidco-web-app-84dbf4f4f9-rc4c5 -n mkadiri
 
 # view logs of a container
 kubectl --namespace=staging logs -f search-6db7577d85-hd4mx
+
+# log output from specific container
+kubectl --namespace=mkadiri --container=quidco-web logs -f quidco-web-app-d9bf5dcfd-j88x2
+
+# exec from specific container
+kubectl --namespace=mkadiri --container=quidco-web exec -ti  quidco-web-app-d9bf5dcfd-j88x2 bash
+
 ```
