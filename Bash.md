@@ -31,4 +31,7 @@ nano -l /web/file.php
 # remove complete line
 go to line and press ctrl + k
 
+# jump to a line
+ctrl + _
+
 ```
