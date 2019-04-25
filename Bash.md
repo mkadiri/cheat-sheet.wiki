@@ -24,4 +24,11 @@ tail -f nohup.out
 # find files
 find . -name *.php
 
+# nano
+# open file with line numbers 
+nano -l /web/file.php
+
+# remove complete line
+go to line and press ctrl + k
+
 ```
