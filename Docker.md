@@ -28,7 +28,13 @@ docker network prune
 
 # prune all
 docker system prune
+```
 
+```
 # execute container with different user 
 docker exec -ti --user build transaction bash 
+
+# docker run with mount and specified user
+docker run -ti -v /Users/mohammedkadiri/projects/quidco/transaction/php-app:/app -v /app/vendor --user build quay.io/maplesyrupgroup/transaction:local bash
+
 ```
