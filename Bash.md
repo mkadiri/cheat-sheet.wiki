@@ -34,4 +34,7 @@ go to line and press ctrl + k
 # jump to a line
 ctrl + _
 
+# check currently logged in user
+whoami
+
 ```
