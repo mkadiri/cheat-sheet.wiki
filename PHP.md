@@ -26,4 +26,7 @@ php -i | grep php.ini
 php -i | grep memory_limit
 cat /etc/php7/php.ini | grep memory_limit
 sed -i 's/memory_limit.*/memory_limit = 512M/' /etc/php7/php.ini
+
+# run composer install with increased memory limit
+php -d memory_limit=-1 /usr/local/bin/composer install
 ```
