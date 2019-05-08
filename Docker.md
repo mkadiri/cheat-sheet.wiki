@@ -28,4 +28,7 @@ docker network prune
 
 # prune all
 docker system prune
+
+# execute container with different user 
+docker exec -ti --user build transaction bash 
 ```
