@@ -29,4 +29,7 @@ kubectl --namespace=mkadiri --container=quidco-web logs -f quidco-web-app-d9bf5d
 # exec from specific container
 kubectl --namespace=mkadiri --container=quidco-web exec -ti  quidco-web-app-d9bf5dcfd-j88x2 bash
 
+# Flush redis cache
+kubectl exec --namespace=mkadiri -ti redis-0 redis-cli FLUSHALL
+
 ```
