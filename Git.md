@@ -11,4 +11,7 @@ git config user.email 'my@email.com'
 # delete tags
 git push --delete origin v1.11.1 && git tag --delete v1.11.1  
 
+# revert code to a previous commit
+git reset --hard head~1
+
 ```
