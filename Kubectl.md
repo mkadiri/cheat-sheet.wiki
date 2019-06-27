@@ -32,7 +32,7 @@ kubectl --namespace=mkadiri --container=quidco-web exec -ti  quidco-web-app-d9bf
 # Flush redis cache
 kubectl exec --namespace=mkadiri -ti redis-0 redis-cli FLUSHALL
 
-# delete pods that `CrashLoopBackOff` status
+# delete pods that have the `CrashLoopBackOff` status
 kubectl --namespace=mkadiri delete pod `kubectl get pods | awk '$3 == "CrashLoopBackOff" {print $1}'`
 
 ```
