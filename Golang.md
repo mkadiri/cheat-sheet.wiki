@@ -1,4 +1,9 @@
 ```
+# install golang on ubuntu
+sudo apt-get update && sudo apt-get install golang-go
+```
+
+```
 # test multiple packages
 go test ./...
 
