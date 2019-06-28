@@ -1,6 +1,9 @@
 ```
 # install golang on ubuntu
 sudo apt-get update && sudo apt-get install golang-go
+
+# clone golang project
+https://github.com/mkadiri/golang-microservice
 ```
 
 ```
