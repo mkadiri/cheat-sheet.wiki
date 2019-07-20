@@ -14,4 +14,8 @@ git push --delete origin v1.11.1 && git tag --delete v1.11.1
 # revert code to a previous commit
 git reset --hard head~1
 
+# store credentials
+git config credential.helper store
+git pull
+
 ```
