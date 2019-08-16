@@ -1,3 +1,0 @@
-- created docker-compose files and dev dockerfiles for multiple services to enable docker use for local development
-- used vagrant to run microservices
-- used kubectl to create environments, deploy containers on kubernetes test cluster
