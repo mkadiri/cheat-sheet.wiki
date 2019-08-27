@@ -29,3 +29,16 @@ sudo apt-get install libxkbcommon-dev && \
 sudo apt-get install xsel xclip && \
 go get github.com/go-vgo/robotgo
 ```
+
+### building and running binary
+```
+# linux
+env GOOS=linux GOARCH=amd64 go build -o app && \
+chmod +x app && \
+./app
+
+# mac os
+env GOOS=darwin GOARCH=amd64 go build -o app && \
+chmod +x app && \
+./app
+```
