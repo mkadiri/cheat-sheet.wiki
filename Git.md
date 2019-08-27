@@ -18,6 +18,7 @@ git reset --hard head~1
 git config credential.helper store
 git pull
 
+
 # rebase, merge commits in to one
 git fetch -p
 git rebase -i origin/master
