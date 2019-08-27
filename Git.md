@@ -18,4 +18,14 @@ git reset --hard head~1
 git config credential.helper store
 git pull
 
+# rebase, merge commits in to one
+git fetch -p
+git rebase -i origin/master
+
+You'll now see an editable page.
+- The first commit should have the keyword `pick` prepended
+- The remaining should use the keyword `f`
+- Save changes and quit `:wq`
+
+git push -f
 ```
