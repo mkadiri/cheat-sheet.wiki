@@ -35,4 +35,9 @@ You'll now see an editable page.
 - Save changes and quit `:wq`
 
 git push -f
+
+
+# amend commit message
+git commit --amend
+git push -f
 ```
