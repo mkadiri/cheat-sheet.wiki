@@ -43,6 +43,6 @@ git push -f
 
 
 # amend commit author
-git commit --amend --author="Mohammed Kadiri <m.kadiri@quidco.com>"
+git commit --amend --author="name <email>"
 git push -f
 ```
