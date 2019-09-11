@@ -40,4 +40,9 @@ git push -f
 # amend commit message
 git commit --amend
 git push -f
+
+
+# amend commit author
+git commit --amend --author="Mohammed Kadiri <m.kadiri@quidco.com>"
+git push -f
 ```
