@@ -45,4 +45,7 @@ git push -f
 # amend commit author
 git commit --amend --author="name <email>"
 git push -f
+
+# show all commits in one line
+git log --oneline
 ```
