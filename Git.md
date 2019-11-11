@@ -48,4 +48,7 @@ git push -f
 
 # show all commits in one line
 git log --oneline
+
+# display all commits of a branch that has yet to be merged in to master
+git log --oneline `git merge-base lazy-mo master`..lazy-mo
 ```
