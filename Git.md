@@ -51,4 +51,9 @@ git log --oneline
 
 # display all commits of a branch that has yet to be merged in to master
 git log --oneline `git merge-base lazy-mo master`..lazy-mo
+
+# pull a branch after rebase (change dest branch if necessary)
+git fetch origin && \
+git reset --hard origin/develop && \
+git pull --rebase
 ```
