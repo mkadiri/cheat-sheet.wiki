@@ -22,3 +22,14 @@ a:hover {
    color:#0000ff;
 }
 ```
+
+### @media rule
+The @media rule is used in media queries to apply different styles for different media types/devices.
+
+```
+@media only screen and (max-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+}
+```
