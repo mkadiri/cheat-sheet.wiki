@@ -43,4 +43,7 @@ docker exec -ti --user build transaction bash
 # docker run with mount and specified user
 docker run -ti -v /Users/mohammedkadiri/projects/quidco/transaction/php-app:/app -v /app/vendor --user build quay.io/maplesyrupgroup/transaction:local bash
 
+# copy file from container to local machine
+docker cp quidco-web:/app/web/public_html/static/v4/assets/images/merchant-icons.svg ~/Downloads/
+
 ```
