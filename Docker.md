@@ -16,9 +16,11 @@ docker exec -i mysql mysql <<< "CREATE DATABASE wallet_test; show databases;"
 ```
 
 ### clean up docker
+
+
 ```
-# remove dangling images
-docker image prune
+docker image prune # remove dangling images
+
 
 # remove volume data
 docker volume prune
