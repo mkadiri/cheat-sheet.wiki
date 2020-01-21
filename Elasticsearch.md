@@ -24,6 +24,12 @@ curl -XPOST elasticsearch:9200/accounts/person/2 -d'
     "job_description" : "Systems administrator and Linux specialit"
 }'
 
+# delete document
+DELETE elasticsearch:9200/accounts/person/1
+
+# delete full index
+DELETE elasticsearch:9200/accounts
+
 ```
 
 References
