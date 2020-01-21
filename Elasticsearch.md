@@ -22,8 +22,7 @@ curl -XPOST elasticsearch:9200/accounts/person/2 -d'
     "name" : "MO",
     "lastname" : "Doe",
     "job_description" : "Systems administrator and Linux specialit"
-}
-'
+}'
 
 ```
 
