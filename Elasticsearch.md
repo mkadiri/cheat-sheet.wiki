@@ -30,6 +30,36 @@ DELETE elasticsearch:9200/accounts/person/1
 # delete full index
 DELETE elasticsearch:9200/accounts
 
+
+# create user documents
+POST /user-events/user/87
+{
+  "user_id": 87,
+  "transactions": [
+    {
+      "transaction_id": 3,
+      "network_transaction_id": 103,
+      "commission": 77
+    }
+  ]
+}
+
+POST /user-events/user/78
+{
+  "user_id": 78,
+  "transactions": [
+    {
+      "transaction_id": 4,
+      "network_transaction_id": 104,
+      "commission": 44
+    }
+  ]
+}
+
+# search all documents
+GET user-events/_search
+
+
 ```
 
 References
