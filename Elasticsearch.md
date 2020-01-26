@@ -59,6 +59,17 @@ POST /user-events/user/78
 # search all documents
 GET user-events/_search
 
+# list all indices
+GET _cat/indices
+
+# list all documents
+GET _search
+{
+  "query": {
+    "match_all": {
+    }
+  }
+} 
 
 ```
 
